@@ -1,0 +1,41 @@
+# Alex Barclay
+
+> Autonomous systems are easy to build and hard to trust. I work on the second problem.
+
+Author: Alex Barclay (Senior Software Engineer, Garmin, Denver).
+Note: Claim links in claims.yaml stay marked unverified until checked by hand.
+
+## Primary Pages
+
+- [Treatise](https://alexanderdbarclay.com/): Single-page overview of systems, shipped work, and essays.
+- [Writing](https://alexanderdbarclay.com/writing/): Published essays, Eidos specification, and project entries.
+- [About](https://alexanderdbarclay.com/writing/about): Background and contact links.
+- [RSS Feed](https://alexanderdbarclay.com/writing/rss.xml): Published essays feed (guids pinned to historical URLs).
+
+## Control Planes and Verification Systems
+
+- [Halyard](https://alexanderdbarclay.com/#halyard): EVENT-DRIVEN RELEASE PIPELINE · MULTI-PLATFORM LAUNCHES
+- [Reqdrive](https://alexanderdbarclay.com/#reqdrive): REQUIREMENTS-TO-PR PIPELINE · DRAFT-BY-DEFAULT GATE
+- [Command-Center](https://alexanderdbarclay.com/#command-center): SUPERVISED MULTI-AGENT CONTROL PLANE · EVENT-SOURCED · CRASH-RESUMABLE
+- [mcp-browser-bridge](https://alexanderdbarclay.com/#mcp-browser-bridge): MCP BROWSER BRIDGE · JSON-RPC OVER WEBSOCKET · CLOSED 11-TOOL SURFACE
+
+## Shipped Catalogue
+
+- [Fathomline](https://alexanderdbarclay.com/writing/projects/fathomline): A deterministic robot-policy (VLA) evaluation harness with Clopper-Pearson CI gating, D10 out-of-envelope monitors, and pinned CPU reproduction. (open source)
+- [Own Ground](https://alexanderdbarclay.com/writing/projects/own-ground): Privacy-first AI consulting and on-premises deployment for regulated professional firms. (closed source)
+- [Tenzy](https://alexanderdbarclay.com/writing/projects/tenzy): A cross-platform 2D study matrix app with FSRS spaced repetition on iOS, Android, and the web. (closed source)
+- [Hexy](https://alexanderdbarclay.com/writing/projects/hexy): A hex map maker for tabletop RPGs, with a live player-facing second screen. (closed source)
+- [Portfolio Site](https://alexanderdbarclay.com/writing/projects/portfolio-site): One repository serves this site and everything under /writing. (open source)
+
+## Published Essays
+
+- [On the Name Eidos](https://alexanderdbarclay.com/writing/on-the-name-eidos): Eidos is Plato's word for Form, though the architecture it names owes nearly as much to Aristotle, who used the same word, and its craftsman is the one the Gnostics described.
+- [The Limits of a Gate](https://alexanderdbarclay.com/writing/the-limits-of-a-gate): An architecture that rests on mechanical enforcement owes an account of where enforcement stops: which rules deserve a gate, who guards the gates, and what a passing gate proves.
+- [Eidos: An Architecture for Cheap Code](https://alexanderdbarclay.com/writing/eidos-an-architecture-for-cheap-code): For fifty years, software architecture has argued about where the boundaries should go, on the shared premise that the code is written by a person whose attention is the scarce resource. That premise no longer holds.
+
+## Eidos Specification
+
+- [Eidos Architecture](https://alexanderdbarclay.com/writing/eidos/architecture): The canonical specification: Forms and implementations, the three commitments, the vocabulary, and the conformance levels that measure a repository against them.
+- [Adopting Eidos](https://alexanderdbarclay.com/writing/eidos/adoption): The playbook for existing projects: assessment, a first gate, forming the load-bearing modules, regenerability drills, and the anti-patterns that undo all four.
+- [Form Template & Gate Registry](https://alexanderdbarclay.com/writing/eidos/form-template): The canonical templates for a Form document and the gate registry, plus the parity check that makes the registry impossible to quietly falsify.
+- [Eidos for Infrastructure](https://alexanderdbarclay.com/writing/eidos/infrastructure): Where declarative tooling already separates Form from implementation, drift is the enemy, and six fitness functions buy an E2 estate in a weekend.

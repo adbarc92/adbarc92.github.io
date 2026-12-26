@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://alexanderdbarclay.com/sitemap-index.xml
+Sitemap: https://alexanderdbarclay.com/writing/sitemap.xml
